@@ -1,0 +1,2 @@
+# Separate GPU backend environment. This version pins Torch and Transformers.
+sglang==0.5.15

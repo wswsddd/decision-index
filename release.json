@@ -1,0 +1,19 @@
+{
+  "submission_name": "Senova-4B-v5",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "checkpoint_step": 801,
+  "weights_directory": "../model",
+  "results_directory": "../results-dataset",
+  "public_suite_edition": "0.3",
+  "primary_public_run": "runs/senova_4b_v5_readtwice",
+  "backend": "sglang",
+  "scoring_version": "sglang-next-token-v1",
+  "logprob_backend": "native",
+  "label_mode": "unified_letters",
+  "enable_thinking": false,
+  "read_twice": true,
+  "model_repository": "WangSenQWQ/Senova-4B-v5",
+  "model_revision": "75d0c655f1a6cfc6185c2aa75840db254f7280ce",
+  "results_repository": "WangSenQWQ/Senova-4B-v5-decision-index-results",
+  "results_revision": "00846a8193661564d0acd8c795a996cfca54e22d"
+}
